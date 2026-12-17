@@ -1,0 +1,1 @@
+Adicionar aqui icon-192.png e icon-512.png para instalação PWA. Ícones ainda não foram gerados nesta versão.
